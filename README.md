@@ -1,8 +1,5 @@
-# 👋 Hi there, I'm Hanmin So (소한민)
+# 👋 소한민(So Hanmin) - starskein
 
-**"물류 현장의 트래픽과 시스템을 잇는 데이터 가교, DX Engineer"**
-
-이기종 시스템 간의 API 연동 병목을 해결하고, 실시간 비동기 트래픽을 안정적으로 처리하는 백엔드 아키텍처 설계에 강점이 있습니다. 데이터의 정합성과 무결성을 최우선으로 고려하며, 단순한 성능 최적화보다는 비즈니스 로직의 순서를 보장하는 안정적인 시스템 통합을 지향합니다.
 
 ### 🛠️ Tech Stack
 - **Backend / API:** `FastAPI`, `Spring Boot`, `Celery`, `Redis Pub/Sub`
