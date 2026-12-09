@@ -1,4 +1,4 @@
-# 👋 소한민(So Hanmin) - starskein
+# 👋 소한민(Hanmin So) - starskein
 
 
 ### 🛠️ Tech Stack
